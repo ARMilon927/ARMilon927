@@ -8,7 +8,7 @@
  <tr>
   <td border="none !important;">
   
-- 🔭 I’m currently working at **[Webatlas Technologies Ltd](https://webatlastech.com/)**
+- 🔭 I’m currently **open to hire**
 
 - 🌱 I’m currently learning **Flutter, Python**
 
@@ -19,8 +19,6 @@
 - 💬 Ask me about **ASP.NET or Angular or Any tech related stuff**
 
 - 📫 How to reach me **a.r.milon927@gmail.com**
-
-- ⚡ Fun fact **I think I am funny**
   
   </td>
   <td><p align="right"> <img align="right" alt="Coding" width="400" src="https://remakelearning.org/wp-content/uploads/2020/01/122.gif"></p></td>
